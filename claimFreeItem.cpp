@@ -61,6 +61,7 @@ int main()
             } 
             case '3': 
             {
+                cout << "\n";
                 cout << "Armor apa yang ingin kamu gacha ??" << endl;
                 cout << "1. Helmet" << endl;
                 cout << "2. Chestplate" << endl;
@@ -68,6 +69,7 @@ int main()
                 cout << "4. Boot" << endl;
                 cout << "Pilihan anda (1/2/3/4) : "; 
                 cin >> pilihan;
+                cout << "\n";
 
                 switch (pilihan)
                 {
